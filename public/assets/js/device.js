@@ -142,6 +142,20 @@
       ],
     },
     {
+      id: 'smarthome',
+      view: 'grid',
+      caption: ['Smart Home', 'Your TP-Link Kasa and Tapo plugs and lights, Google speakers and displays, and Home Assistant devices, plus Add devices and Network & self-hosting. L1 and R1 change tabs.'],
+      items: [
+        ['lamp', 'Desk lamp', 'TP-Link · On', 'i-sun', '>Toggling the lamp', ['Desk lamp', 'A on a light or plug switches it; X opens its controls.']],
+        ['plug', 'Console plug', 'TP-Link · Off', 'i-plug', '>Toggling the plug', ['Console plug', 'A on a light or plug switches it; X opens its controls.']],
+        ['speaker', 'Living room speaker', 'Google · Playing', 'i-music', '>Opening the speaker controls', ['Living room speaker', 'A on a speaker opens its controls; X plays or pauses.']],
+        ['display', 'Kitchen display', 'Google · Idle', 'i-monitor', '>Opening the display controls', ['Kitchen display', 'A on a display opens its controls.']],
+        ['hass', 'Home Assistant', '12 devices', 'i-settings', '>Opening Home Assistant devices', ['Home Assistant', 'Home Assistant devices appear here once it is connected.']],
+        ['add', 'Add devices', 'TP-Link, Google, Home Assistant, Apple Home', 'i-download', '>Opening Add devices', ['Add devices', 'Sign in to TP-Link, Google Home, Home Assistant or Apple Home, or reveal hidden devices.']],
+        ['network', 'Network & self-hosting', 'Pi-hole, Tailscale, VPN', 'i-network', '>Opening Network & self-hosting', ['Network & self-hosting', 'Pi-hole, Tailscale, WireGuard and your router, from the couch.']],
+      ],
+    },
+    {
       id: 'favourites',
       view: 'grid',
       caption: ['Favourites', 'Your favourite games A to Z, then everything else you marked, then your saved videos. X on any tile adds or removes it.'],
@@ -224,7 +238,7 @@
     chat: ['Chat', 'The community Discord channel on the handheld, voice clips, a Voice tab that joins the community voice room in one press, and a Juka AI tab. The badge counts unread messages.'],
     tools: ['Tools', 'The IP address, FTP and SFTP, the phone companion, Screen Share, Save sync, Party Mode, Controller Mode, everyday apps, the Toolbox and the Security & trust page.'],
     files: ['Files', 'A file manager for the card: open photos, music, videos and books, extract archives, and move files between two consoles.'],
-    settings: ['Settings', 'Display, over 50 themes, the Home layout, Voice & AI, JukaHub OS and seven languages.'],
+    settings: ['Settings', 'Display, 50+ themes, the Home layout, Voice & AI, JukaHub OS and 11 languages.'],
     search: ['Search', 'Y from anywhere on Home: apps, games, settings rows, files and the web, typed, said or sent from your phone.'],
     ps4: ['PS4', 'JukaHub’s own Remote Play client: it finds the console on your network, pairs once with a PIN, and streams.'],
     ps5: ['PS5', 'Remote Play for the PS5 as well. A PS5 also needs your PSN account ID, which your phone can send.'],
@@ -636,7 +650,7 @@
     layout: 'tabs', // tabs | standard
     view: 'home', // home | panel | teardown | stock
     focus: 'continue', // Standard's focused control
-    tab: 'recent',
+    tab: 'main',
     tabFocus: 'tile', // strip | tile | exit (Tabs)
     tabIndex: {}, // the focused tile of each tab
     tabRects: [],

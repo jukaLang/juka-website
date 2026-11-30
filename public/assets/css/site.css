@@ -83,6 +83,61 @@
   --mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", "Segoe UI Mono", Menlo, Consolas, monospace;
 }
 
+/* ── Visual refresh ─────────────────────────────────────────────────────── */
+body::before {
+  background:
+    radial-gradient(72vmax 54vmax at 4% -10%, rgba(34, 211, 238, 0.16), transparent 60%),
+    radial-gradient(46vmax 34vmax at 78% -14%, rgba(37, 99, 235, 0.10), transparent 62%),
+    radial-gradient(68vmax 56vmax at 106% 110%, rgba(124, 58, 237, 0.18), transparent 60%),
+    linear-gradient(160deg, var(--navy-a) 0%, var(--ground) 46%, #050812 100%);
+}
+
+.hero__title {
+  background: linear-gradient(120deg, #f8fbff 0%, #7dd3fc 42%, #c084fc 100%);
+}
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  .hero__title {
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+.btn--primary {
+  background: linear-gradient(135deg, var(--cyan) 0%, #38bdf8 55%, var(--violet-rim) 100%);
+  box-shadow: 0 8px 30px rgba(34, 211, 238, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.08) inset;
+}
+
+.btn--primary:hover {
+  box-shadow: 0 12px 40px rgba(34, 211, 238, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.12) inset;
+  transform: translateY(-1px) scale(1.02);
+}
+
+.topbar {
+  background: rgba(4, 7, 13, 0.5);
+  backdrop-filter: saturate(180%) blur(22px);
+  -webkit-backdrop-filter: saturate(180%) blur(22px);
+}
+
+.tile {
+  transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease), border-color 0.2s var(--ease);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.tile:hover,
+.tile:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.35), 0 0 0 1px var(--cyan-line);
+}
+
+.stats li {
+  padding: 18px 18px 16px;
+  border-radius: var(--r-ctl);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+  border: 1px solid var(--line);
+}
+
 /* ── Base ───────────────────────────────────────────────────────────────── */
 *,
 *::before,
@@ -1074,22 +1129,28 @@ hr {
   pointer-events: none;
 }
 
+.cap--select,
+.cap--start,
+.cap--menu {
+  width: 2.6%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
 .cap--select {
-  left: 15.6%;
-  top: 9.5%;
+  left: 84%;
+  top: 88%;
 }
 
 .cap--start {
-  left: 84.4%;
-  top: 9.5%;
+  left: 90%;
+  top: 88%;
 }
 
 .cap--menu {
-  left: 5.7%;
-  top: 60%;
-  width: 3.2%;
-  height: auto;
-  aspect-ratio: 1;
+  left: 10%;
+  top: 88%;
 }
 
 .pad-btn.is-down,
